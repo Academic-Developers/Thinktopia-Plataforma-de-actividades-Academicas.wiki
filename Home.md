@@ -25,7 +25,7 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 
 ###  Semana 2: 
 - Se comenzó a redactar el documento IEEE830.
--
+- Se asignaron tareas específicas a cada integrante para avanzar y finalizar el documento de requerimientos del sistema.
 
 ###  Semana 3: 
 ###  Semana 4: 
