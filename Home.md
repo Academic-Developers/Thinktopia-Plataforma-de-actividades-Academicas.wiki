@@ -1,0 +1,40 @@
+ # # Wiki del Proyecto – Academic Developers
+
+Bienvenidos a la documentación del proyecto del equipo **Academic Developers**. Aquí vas a encontrar toda la información relevante, organizada en distintas secciones:
+
+1 Registro y novedades del equipo
+3 Historias de usuario
+
+# #  1 🧑‍💻 Integrantes del equipo:
+
+| Nº | Nombre completo                          | Rol       | Usuario GitHub       |
+|----|------------------------------------------|---------- |----------------------|
+| 1  | Checa Evelin                             | Developer | evecheca             |
+| 2  | Cáceres Giménez Cesia Fiorella           | Developer | Cesiaf               |
+| 3  | Ferreyra Dubouloy Nahir                  | Developer | Nahirfd              |
+| 4  | Toro Goitea Francisco Nicolas            | Developer | frantoro10           |
+| 5  | Cabrera Milagros Magaly                  | Scrum     | MilagrosCabrera23    |
+| 6  | Sánchez, Carolina Soledad                | Developer | carolita-s           |
+
+
+# #  2 -📅 Novedades del equipo:
+
+### Semana 1: 
+- Se conformo el quipo de trabajo. 
+- Se definió el nombre del grupo: **Academic Developers** junto a el proyecto a realizar. 
+- Se definieron los roles del equipo.
+- Se completó la inscripción del equipo en la plataforma.
+
+###  Semana 2: 
+- Se comenzó a redactar el documento IEEE830.
+-
+
+###  Semana 3: 
+###  Semana 4: 
+###  Semana 5: 
+###  Semana 6:
+###  Semana 7:  
+
+# #  3 - Documento de requisitos (IEEE 830): 
+
+# #  4 - Documento de requisitos (IEEE 830): 
