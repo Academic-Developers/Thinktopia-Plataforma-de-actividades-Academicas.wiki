@@ -34,8 +34,7 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 ###  Semana 7:  
 
 # #  3 - Documento de requisitos (IEEE 830): 
-Podés acceder al documento completo de requisitos en el siguiente enlace:
-
+Este documento contiene la especificación de requisitos del sistema, siguiendo el estándar IEEE 830 adaptado a metodologías ágiles.
 👉 [Documento IEEE 830 - Thinktopia](https://docs.google.com/document/d/1W5lJDLA7XYHNT62Umq6NRw_QPu7rPvCD/edit)
 
 # #  4 - Historias de Usuario: 
