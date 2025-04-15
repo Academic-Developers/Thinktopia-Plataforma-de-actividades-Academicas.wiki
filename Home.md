@@ -2,8 +2,6 @@
 
 Bienvenidos a la documentación del proyecto del equipo **Academic Developers**. Aquí vas a encontrar toda la información relevante, organizada en distintas secciones:
 
-1 Registro y novedades del equipo
-3 Historias de usuario
 
 # #  1 🧑‍💻 Integrantes del equipo:
 
