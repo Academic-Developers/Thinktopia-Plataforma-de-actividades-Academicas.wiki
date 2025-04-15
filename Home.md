@@ -36,5 +36,12 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 ###  Semana 7:  
 
 # #  3 - Documento de requisitos (IEEE 830): 
+Podés acceder al documento completo de requisitos en el siguiente enlace:
 
-# #  4 - Documento de requisitos (IEEE 830): 
+👉 [Documento IEEE 830 - Thinktopia](https://docs.google.com/document/d/1W5lJDLA7XYHNT62Umq6NRw_QPu7rPvCD/edit)
+
+# #  4 - Historias de Usuario: 
+Las historias de usuario para el desarrollo de la plataforma **Thinktopia** fueron redactadas teniendo en cuenta los diferentes roles y funcionalidades esperadas del sistema.
+
+🔗 [Ver Historias de Usuario - Thinktopia](https://docs.google.com/spreadsheets/d/167mXDvXMA6Rzww7wpBi-KkKMlpa7xbkX/edit?gid=1014978083)
+
