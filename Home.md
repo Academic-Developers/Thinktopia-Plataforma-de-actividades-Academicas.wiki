@@ -5,13 +5,13 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 
 # #  1 🧑‍💻 Integrantes del equipo:
 
-| Nº | Nombre completo                          | Rol       | Usuario GitHub       |
+| Nº | Nombre completo                          | Rol       | Usuario Git          |
 |----|------------------------------------------|---------- |----------------------|
 | 1  | Checa Evelin                             | Developer | evecheca             |
 | 2  | Cáceres Giménez Cesia Fiorella           | Developer | Cesiaf               |
 | 3  | Ferreyra Dubouloy Nahir                  | Developer | Nahirfd              |
-| 4  | Toro Goitea Francisco Nicolas            | Developer | frantoro10           |
-| 5  | Cabrera Milagros Magaly                  | Scrum     | MilagrosCabrera23    |
+| 4  | Toro Goitea Francisco Nicolas            | Developer | Francisco            |
+| 5  | Cabrera Milagros Magaly                  | Scrum     | MilagrosCabrera      |
 | 6  | Sánchez, Carolina Soledad                | Developer | carolita-s           |
 
 
@@ -28,6 +28,8 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 - Se asignaron tareas específicas a cada integrante para avanzar y finalizar el documento de requerimientos del sistema.
 
 ###  Semana 3: 
+- Se asignaron tareas a cada integrante para poder completar y finalizar la plantilla del Product Backlog en tiempo y forma. 
+
 ###  Semana 4: 
 ###  Semana 5: 
 ###  Semana 6:
