@@ -29,6 +29,7 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 
 ###  Semana 3: 
 - Se asignaron tareas a cada integrante para poder completar y finalizar la plantilla del Product Backlog en tiempo y forma. 
+- Nuestra compañera Nahir Ferreyra, no va a seguir realizando con  nosotros el proyecto. 
 
 ###  Semana 4: 
 ###  Semana 5: 
