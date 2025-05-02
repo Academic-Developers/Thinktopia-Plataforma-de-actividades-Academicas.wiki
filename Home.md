@@ -31,7 +31,10 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 - Se asignaron tareas a cada integrante para poder completar y finalizar la plantilla del Product Backlog en tiempo y forma. 
 - Nuestra compañera Nahir Ferreyra, no va a seguir realizando con  nosotros el proyecto. 
 
-###  Semana 4: Se finalizaron las tareas correspondientes a la entrega 1 de la evidencia y se procedio a realizar la PLANNING junto con la asignación de tareas de cada integrante. 
+###  Semana 4:
+- Se finalizaron las tareas correspondientes a la entrega 1 de la evidencia.
+- Se realizo la PLANNING junto con la asignación de tareas de cada integrante.
+
 ###  Semana 5: 
 ###  Semana 6:
 ###  Semana 7:  
