@@ -1,4 +1,4 @@
-# 📄 Requerimientos del Sistema
+# 📄 Requerimientos del Sistema - Thinktopia 
 
 En esta sección se detallan los requerimientos funcionales del sistema y, en futuras versiones, también se incluirán los requerimientos no funcionales. Se define el alcance del proyecto, las funcionalidades clave, las restricciones identificadas y los objetivos propuestos. 
 El documento fue redactado en base al documento IEEE 830 y adaptados al enfoque ágil del proyecto Thinktopia.
