@@ -5,6 +5,8 @@
 
 ## 1 -Sprint Planning: 
 
+
+
 ## 2 - Scrum Daily: 
  
 - Dia 1: 29/04/25 estuvo presente: Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
@@ -14,6 +16,7 @@
 - Dia 5: 
 - Dia 6: 
 
-## 3 - Sprint Review: 
+## 3 - Sprint Retrospective: 
+- Dia 1: 
+- Dia 2: 
 
-## 4 - 
