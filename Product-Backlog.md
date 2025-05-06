@@ -1,4 +1,4 @@
-# 4 - 4️⃣ Product Backlog - **Academic Developers**
+#  Product Backlog - **Academic Developers**
 
 Este documento presenta el Product Backlog del proyecto **Thinktopia – Plataforma de Actividades Académicas** , fue organizado en diferentes historias de usuario priorizadas considerando las funcionalidades clave esperadas del sistema, la complejidad técnica y los roles involucrados.
 
