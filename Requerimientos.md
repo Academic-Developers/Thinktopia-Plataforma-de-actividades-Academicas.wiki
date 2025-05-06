@@ -1,6 +1,8 @@
 # 📄 Requerimientos del Sistema - Thinktopia 
 
-En esta sección se detallan los requerimientos funcionales del sistema y, en futuras versiones, también se incluirán los requerimientos no funcionales. Se define el alcance del proyecto, las funcionalidades clave, las restricciones identificadas y los objetivos propuestos. 
+En esta sección se detallan los requerimientos funcionales para la **Plataforma de Actividades Academicas**  y, en futuras versiones, también se incluirán los requerimientos no funcionales. 
+
+Se define el alcance del proyecto, las funcionalidades clave, las restricciones identificadas y los objetivos propuestos. 
 El documento fue redactado en base al documento IEEE 830 y adaptados al enfoque ágil del proyecto Thinktopia.
 
 
@@ -17,4 +19,5 @@ Límites impuestos por tecnología, tiempo, herramientas o políticas institucio
 3️⃣ Requerimientos funcionales:
 Lista de funciones específicas que el sistema debe realizar, los requerimientos de color gris no serán implementados en esta versión.
 
-**Link de requerimientos:** 🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1W5lJDLA7XYHNT62Umq6NRw_QPu7rPvCD/edit)
+
+**Link de requerimientos:**  🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1W5lJDLA7XYHNT62Umq6NRw_QPu7rPvCD/edit)
