@@ -4,7 +4,17 @@
 
 
 ## 1 -Sprint Planning: 
+En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actual:
 
+- **Sprint Goal:** Indicamos el objetivo que queremos alcanzar al final del Sprint.
+- **Historias de Usuario Seleccionadas:** Nombramos los ítems del backlog priorizados con su estimación y responsable asignado.
+-** Tareas Técnicas por Historia**: Se realiza la descomposición técnica de cada historia para facilitar su desarrollo.
+- **Capacidad del Equipo**: Se detalla la disponibilidad de cada integrante durante el Sprint.
+- **Definition of Done (DoD)**: Definimos los criterios mínimos para considerar que una tarea está finalizada.
+- **Riesgos o Impedimentos**:  Describimos los posibles bloqueos que puedan afectar el cumplimiento del Sprint.
+- **Notas Adicionales**: Creamos un registro de acuerdos, aclaraciones o temas a seguir durante el ciclo.
+
+**Link de Planning:** (https://docs.google.com/document/d/1HuNSNUaXhJUo4apQuTRGgukh4DV3jcx9M5L00f-VfzI/edit?tab=t.0#heading=h.n41vxporc5v3 )
 
 
 ## 2 - Scrum Daily: 
