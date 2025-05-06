@@ -1,4 +1,4 @@
-# 📄 Requerimientos del Sistema - **Academic Developers**
+# 3- 📄 Requerimientos del Sistema - **Academic Developers**
 
 En esta sección se detallan los requerimientos funcionales para la **Thinktopia - Plataforma de Actividades Academicas**  y, en futuras versiones, también se incluirán los requerimientos no funcionales. 
 
