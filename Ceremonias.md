@@ -9,10 +9,10 @@
 
 ## 2 - Scrum Daily: 
  
-- Dia 1: 29/04/25 estuvo presente: Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
-- Dia 2: 1/05/25 estuvo presente: Cesia, Milagros, Eve, Fran y no hubo imprevistos.
-- Dia 3: 2/05/25 estuvo presente: Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
-- Dia 4: 6/05/25 estuvo presente: Cesia, Milagros, Eve, Fran y no hubo imprevistos.
+- Dia 1: 29/04/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
+- Dia 2: 1/05/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y no hubo imprevistos.
+- Dia 3: 2/05/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
+- Dia 4: 6/05/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y no hubo imprevistos.
 - Dia 5: 
 - Dia 6: 
 
