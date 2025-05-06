@@ -33,10 +33,15 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 
 ###  Semana 4:
 - Se finalizaron las tareas correspondientes a la entrega 1 de la evidencia.
-- Se realizo la PLANNING junto con la asignación de tareas de cada integrante.
 
 ###  Semana 5: 
+- Se realizo la PLANNING junto con la asignación de tareas de cada integrante. 
+- Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia. 
+
 ###  Semana 6:
+- 
+
 ###  Semana 7:  
+- 
 
 
