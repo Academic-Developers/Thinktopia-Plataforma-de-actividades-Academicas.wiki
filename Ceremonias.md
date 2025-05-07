@@ -14,7 +14,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - **Riesgos o Impedimentos**:  Describimos los posibles bloqueos que puedan afectar el cumplimiento del Sprint.
 - **Notas Adicionales**: Creamos un registro de acuerdos, aclaraciones o temas a seguir durante el ciclo.
 
-**Link de Planning:** (https://docs.google.com/document/d/1HuNSNUaXhJUo4apQuTRGgukh4DV3jcx9M5L00f-VfzI/edit?tab=t.0#heading=h.n41vxporc5v3 )
+**Link de Planning:** (https://docs.google.com/document/d/1d8M0v6Db7U4TWbVXJR7-2Y1UKb8PXZPl3KyXYMMCRpM/edit?tab=t.0)
 
 
 ## 2 - Scrum Daily: 
