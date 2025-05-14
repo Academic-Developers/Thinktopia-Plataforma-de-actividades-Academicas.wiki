@@ -24,7 +24,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Dia 3: 2/05/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
 - Dia 4: 6/05/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y no hubo imprevistos.
 - Dia 5: 7/05/25 estuvo presente: Caro, Cesia, Milagros, Eve y hubo imprevistos en cuanto a organizacion de horario por parte de todos.
-- Dia 6: 
+- Dia 6: 10/5/25 estuvimos presentes todos menos Caro a traves de mensajes, el imprevisto fue no coordinar los horarios. 
 
 ## 3 - Sprint Retrospective: 
 - Dia 1: 
