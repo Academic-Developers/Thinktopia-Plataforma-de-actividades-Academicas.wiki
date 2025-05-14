@@ -24,7 +24,8 @@
 - Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia. 
 
 ###  Semana 6:
-- 
+- Caro ya no pertenece al equipo por razones personales. 
+- Finalizamos las tareas en tiempo y forma para la evidencia 2. 
 
 ###  Semana 7:  
 - 
