@@ -8,7 +8,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 - **Sprint Goal:** Indicamos el objetivo que queremos alcanzar al final del Sprint.
 - **Historias de Usuario Seleccionadas:** Nombramos los ítems del backlog priorizados con su estimación y responsable asignado.
--** Tareas Técnicas por Historia**: Se realiza la descomposición técnica de cada historia para facilitar su desarrollo.
+- **Tareas Técnicas por Historia**: Se realiza la descomposición técnica de cada historia para facilitar su desarrollo.
 - **Capacidad del Equipo**: Se detalla la disponibilidad de cada integrante durante el Sprint.
 - **Definition of Done (DoD)**: Definimos los criterios mínimos para considerar que una tarea está finalizada.
 - **Riesgos o Impedimentos**:  Describimos los posibles bloqueos que puedan afectar el cumplimiento del Sprint.
