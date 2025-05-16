@@ -38,7 +38,7 @@
 
 ***
 
-### ## Riesgos o Impedimentos
+### Riesgos o Impedimentos
 * Posible falta de alineación visual entre las diferentes vistas
 * Limitaciones de tiempo por otras materias o entregas
 * Falta de contenido real para simular ciertos datos visuales
