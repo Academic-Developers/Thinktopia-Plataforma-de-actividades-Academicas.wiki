@@ -26,8 +26,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Dia 6: 10/5/25 estuvimos presentes todos menos Caro a traves de mensajes, el imprevisto fue no coordinar los horarios. 
 - Dia 7: 14/5/25 estuvimos presentes todos menos Caro a traves de mensajes, el imprevisto fue nuevamente no coordinar la hora prevista para la reunion.
 - Dia 8: 17/5/25 estuvimos presentes todos menos Caro a traves de mensajes, el imprevisto fue nuevamente no coordinar para la reunion.
-
-
+- Dia 9: 18/5/25 estuvimos presentes todos menos Magui y no hubo imprevistos en la reunion. 
 ## 3 - Sprint Retrospective: 
 - Dia 1: 
 - Dia 2: 
