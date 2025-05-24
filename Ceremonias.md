@@ -37,7 +37,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **📅 Fecha:** 23/04  
 **👥 Participantes:** Fran, Eve, Magui, Cesia.
 
-**🔗 Link a la retrospectiva:**(https://docs.google.com/document/d/1Wn2_vxXfhPeK_qeh6V09XXrLG5fSv6EFXg0uGlwuyEs/edit?tab=t.0#heading=h.n41vxporc5v3)
+**🔗 Link a la retrospectiva:**(https://docs.google.com/document/d/1K8CHbWupi5AHggaDY_Q-XEC6YXx6bAExNq-xp0o1Ndc/edit?tab=t.0#heading=h.n41vxporc5v3)
 
 
 
