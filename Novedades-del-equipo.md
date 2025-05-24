@@ -28,4 +28,5 @@
 - Finalizamos las tareas en tiempo y forma para la evidencia 2. 
 
 ###  Semana 7:  
-- 
+- Realizamos la retrospectiva correspondiente al Sprint 1. 
+- Se definió las tareas a realizar para el sprint 2 y la distribución de las mismas.
