@@ -3,7 +3,7 @@
  Bienvenidos a la sección de **Ceremonias Scrum** que realizamos en equipo para el proyecto **Thinktopia – Plataforma de Actividades Académicas**, aquí vas a encontrar información clara y organizada sobre las principales ceremonias que guían nuestro proceso de desarrollo ágil, su propósito, frecuencia y cómo las aplicamos dentro del proyecto Thinktopia.
 
 
-## 1 -Sprint Planning: 
+## 1 -Sprint Planning 1 y 2 : 
 En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actual:
 
 - **Sprint Goal:** Indicamos el objetivo que queremos alcanzar al final del Sprint.
@@ -13,7 +13,9 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - **Riesgos o Impedimentos**:  Describimos los posibles bloqueos que puedan afectar el cumplimiento del Sprint.
 - **Notas Adicionales**: Creamos un registro de acuerdos, aclaraciones o temas a seguir durante el ciclo.
 
-**Link de Planning:** (https://docs.google.com/document/d/1d8M0v6Db7U4TWbVXJR7-2Y1UKb8PXZPl3KyXYMMCRpM/edit?tab=t.0)
+**Link de Planning 1:** (https://docs.google.com/document/d/1d8M0v6Db7U4TWbVXJR7-2Y1UKb8PXZPl3KyXYMMCRpM/edit?tab=t.0)
+
+**Link de Planning 2:**(https://docs.google.com/document/d/1Wn2_vxXfhPeK_qeh6V09XXrLG5fSv6EFXg0uGlwuyEs/edit?tab=t.0#heading=h.n41vxporc5v3)
 
 
 ## 2 - Scrum Daily: 
@@ -27,7 +29,15 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Dia 7: 14/5/25 estuvimos presentes todos menos Caro a traves de mensajes, el imprevisto fue nuevamente no coordinar la hora prevista para la reunion.
 - Dia 8: 17/5/25 estuvimos presentes todos menos Caro a traves de mensajes, el imprevisto fue nuevamente no coordinar para la reunion.
 - Dia 9: 18/5/25 estuvimos presentes todos menos Magui y no hubo imprevistos en la reunion. 
+
+
 ## 3 - Sprint Retrospective: 
-- Dia 1: 
-- Dia 2: 
+
+### SPRINT 1:
+**📅 Fecha:** 23/04  
+**👥 Participantes:** Fran, Eve, Magui, Cesia.
+
+**🔗 Link a la retrospectiva:**(https://docs.google.com/document/d/1Wn2_vxXfhPeK_qeh6V09XXrLG5fSv6EFXg0uGlwuyEs/edit?tab=t.0#heading=h.n41vxporc5v3)
+
+
 
