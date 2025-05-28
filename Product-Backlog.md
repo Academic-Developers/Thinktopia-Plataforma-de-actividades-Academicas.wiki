@@ -11,4 +11,4 @@ Este documento se organiza en las siguientes secciones:
 - **Sprint 1** :  Es un subconjunto del Product Backlog correspondiente al Sprint mencionado, donde se detallan las historias de usuario seleccionadas para ese sprint, desglosandolas en tareas específicas con sus respectivos responsables y estimación en puntos de historia, según los criterios de priorización definidos previamente.
 
 
-### Link de historias de usuario: 🔗 [Ver Historias de Usuario - Thinktopia](https://docs.google.com/spreadsheets/d/1E2gwYcQeEaRjR16yxTh9TCEPZS9rKEK9/edit?rtpof=true&gid=1014978083#gid=1014978083)
+### Link de historias de usuario: 🔗 [Ver Historias de Usuario - Thinktopia](https://docs.google.com/spreadsheets/d/167mXDvXMA6Rzww7wpBi-KkKMlpa7xbkX/edit?gid=1014978083#gid=1014978083)
