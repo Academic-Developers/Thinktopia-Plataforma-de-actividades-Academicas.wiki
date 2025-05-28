@@ -20,4 +20,4 @@ Límites impuestos por tecnología, tiempo, herramientas o políticas institucio
 Lista de funciones específicas que el sistema debe realizar, los requerimientos de color gris no serán implementados en esta versión.
 
 
-**Link de requerimientos:**  🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1Yc-iDU_-P97A7l2bI66b9oTSt_zp-Osc/edit)
+**Link de requerimientos:**  🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1W5lJDLA7XYHNT62Umq6NRw_QPu7rPvCD/edit)
