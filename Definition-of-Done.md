@@ -13,8 +13,6 @@
 
 * Correcciones o mejoras
 
-* QA o validaciones visuales
-
 * Documentación asociada a entregas
 
 ## Requisitos generales:
@@ -56,49 +54,6 @@ Cada tarea (TK) o ítem se considerará “Hecho” solo si cumple con los crite
 - Se referencia correctamente desde el Readme o la Wiki si es relevante.
 
 
-### Tareas de QA / Validación (pruebas, revisiones, validaciones manuales o automáticas)
-
-- Se realizó la revisión de calidad correspondiente (visuales, usabilidad, validadores).
-
-- Se documentaron los resultados de las pruebas (en una issue, comentario o documento).
-
-- Se identificaron errores o aspectos a mejorar si los hubiera.
-
-- Se comunicaron hallazgos al responsable de la tarea evaluada.
-
-- Se propusieron soluciones si correspondía.
-
-- Las herramientas de validación (ej. Lighthouse, W3C, extensión de accesibilidad) fueron utilizadas.
-
-
-### Tareas de Planificación y Organización (issues, backlog, milestones, sistema de trabajo)
-
-- Las tareas se definieron siguiendo la nomenclatura sugerida (US, TK, QA, PLAN, DOC, etc.).
-
-- Las etiquetas aplicadas son correctas (tipo, prioridad, sprint, etc.).
-
-- El milestone correspondiente fue asignado correctamente.
-
-- La tarea está reflejada en el tablero Kanban en el estado correcto.
-
-- Las estimaciones fueron completadas y razonables (si aplica).
-
-- Se comunicó o documentó cualquier cambio relevante al equipo.
-
-
-## Validación
-
-**Antes de marcar una tarea como "Hecha":**
-
-- Todas las **dependencias** relacionadas están completadas antes de cerrar la tarea.
-
-- El entregable está **alineado al Sprint actual y a la planificación** del equipo.
-
-- El commit incluye un **mensaje claro y coherente** con los cambios realizados.
-
-- La tarea fue **validada o revisada por otro integrante** del equipo si aplica.
-
-
 ## Consideraciones y exclusiones
 
 - Este DoD no incluye pruebas unitarias ni de integración, ya que no están contempladas en esta etapa del proyecto.
@@ -108,17 +63,7 @@ Cada tarea (TK) o ítem se considerará “Hecho” solo si cumple con los crite
 - Si una tarea depende de otra, no se debe cerrar hasta que todas las dependencias estén resueltas.
  
 
-## Riesgos o impedimentos comunes
 
-- Falta de contenido real para simular escenarios (por ejemplo, datos académicos).
-
-- Limitaciones de tiempo debido a otras materias o entregas.
-
-- Errores en entornos compartidos (por ejemplo, conflictos de Git, merge mal hecho o branches desactualizadas).
-
-- Dependencias externas no resueltas, como decisiones de diseño, contenido pendiente o ajustes en la documentación.
-
-- Falta de experiencia previa en ciertas tecnologías o herramientas (por ejemplo, uso avanzado de Bootstrap, testing).
 
   
 
