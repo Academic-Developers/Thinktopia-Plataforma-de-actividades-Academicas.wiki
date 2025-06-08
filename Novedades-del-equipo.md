@@ -30,3 +30,12 @@
 ###  Semana 7:  
 - Realizamos la retrospectiva correspondiente al Sprint 1. 
 - Se definió las tareas a realizar para el sprint 2 y la distribución de las mismas.
+
+###  Semana 8:  
+- Comenzamos a realizar las actividades correspondientes al Sprint 2.
+- Corregimos errores en las actividades y mejoramos la dinámica en el grupo en cuanto a tareas.  
+
+###  Semana 9:  
+- Terminamos la evidencia 3 en tiempo y forma. 
+
+
