@@ -38,4 +38,6 @@
 ###  Semana 9:  
 - Terminamos la evidencia 3 en tiempo y forma. 
 
+###  Semana 10:  
+- Realizamos la retrospectiva. 
 
