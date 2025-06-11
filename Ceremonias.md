@@ -39,7 +39,11 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **📅 Fecha:** 23/04  
 **👥 Participantes:** Fran, Eve, Magui, Cesia.
 
-**🔗 Link a la retrospectiva:**(https://docs.google.com/document/d/1K8CHbWupi5AHggaDY_Q-XEC6YXx6bAExNq-xp0o1Ndc/edit?tab=t.0#heading=h.n41vxporc5v3)
+**🔗 Link a la retrospectiva 1:**(https://docs.google.com/document/d/1K8CHbWupi5AHggaDY_Q-XEC6YXx6bAExNq-xp0o1Ndc/edit?tab=t.0#heading=h.n41vxporc5v3)
 
+### SPRINT 2:
+**📅 Fecha:** --/06  
+**👥 Participantes:** Fran, Eve, Magui, Cesia.
 
+**🔗 Link a la retrospectiva 2:**(https://app.mural.co/t/thinktopia0465/m/thinktopia0465/1749682806695/eea72b327eb0e7f263f86724f67f3baf44909216)
 
