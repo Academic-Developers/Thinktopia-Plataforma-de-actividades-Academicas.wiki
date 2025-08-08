@@ -1,7 +1,7 @@
 
 
 # #   📅 Novedades del equipo:
-
+## Primer Cuatrimestre 
 ### Semana 1: 
 - Se conformo el quipo de trabajo. 
 - Se definió el nombre del grupo: **Academic Developers** junto a el proyecto a realizar. 
@@ -40,4 +40,10 @@
 
 ###  Semana 10:  
 - Realizamos la retrospectiva. 
+
+## Segundo Cuatrimestre 
+
+## Semana 1: 
+- Evelin Checa ya no sigue en el equipo por razones personales. 
+- Comenzamos a realizar las actividades correspondientes al Sprint 3.
 
