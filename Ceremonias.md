@@ -17,6 +17,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 **Link de Planning 2:**(https://docs.google.com/document/d/1Wn2_vxXfhPeK_qeh6V09XXrLG5fSv6EFXg0uGlwuyEs/edit?tab=t.0#heading=h.n41vxporc5v3)
 
+**Link de Planning 3:**(https://docs.google.com/document/d/1Bn1Qq2D7sdZmcq8PA5WLPegzPd93HQ3r0hlcsOylUwU/edit?tab=t.0)
 
 ## 2 - Scrum Daily: 
  
@@ -31,7 +32,8 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Dia 9: 18/5/25 estuvimos presentes todos menos Magui y no hubo imprevistos en la reunión. 
 - Dia 10: 24/5/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
 - Dia 10: 30/5/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
-- Dia 10: 7/06/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
+- Dia 10: 07/06/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
+- Dia 11: 09/08/25 estuvimos todos (Fran, Cesia, Magui) y no hubo imprevistos. 
 
 ## 3 - Sprint Retrospective: 
 
@@ -42,8 +44,14 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **🔗 Link a la retrospectiva 1:**(https://docs.google.com/document/d/1K8CHbWupi5AHggaDY_Q-XEC6YXx6bAExNq-xp0o1Ndc/edit?tab=t.0#heading=h.n41vxporc5v3)
 
 ### SPRINT 2:
-**📅 Fecha:** --/06  
+**📅 Fecha:** 21/07  
 **👥 Participantes:** Fran, Eve, Magui, Cesia.
 
 **🔗 Link a la retrospectiva 2:**(https://app.mural.co/t/thinktopia0465/m/thinktopia0465/1749682806695/eea72b327eb0e7f263f86724f67f3baf44909216)
+
+### SPRINT 3:
+**📅 Fecha:** --/08  
+**👥 Participantes:** Fran, Magui, Cesia.
+
+** 🔗 Link a la retrospectiva 3:
 
