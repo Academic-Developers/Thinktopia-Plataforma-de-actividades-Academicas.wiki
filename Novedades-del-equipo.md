@@ -43,7 +43,7 @@
 
 ## Segundo Cuatrimestre 
 
-## Semana 1: 
+### Semana 1: 
 - Evelin Checa ya no sigue en el equipo por razones personales. 
 - Comenzamos a realizar las actividades correspondientes al Sprint 3.
 
