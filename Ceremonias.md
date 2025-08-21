@@ -34,7 +34,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Dia 10: 30/5/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
 - Dia 10: 07/06/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
 - Dia 11: 09/08/25 estuvimos todos (Fran, Cesia, Magui) y no hubo imprevistos. 
-- Día 12:Estuvo Cesia y Fran,el imprevisto fue no coordinar el horario.
+- Día 12: 19/08/25 estuvieron presentes Cesia y Fran,el imprevisto fue no coordinar el horario.
  
 ## 3 - Sprint Retrospective: 
 
