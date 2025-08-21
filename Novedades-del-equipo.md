@@ -47,3 +47,6 @@
 - Evelin Checa ya no sigue en el equipo por razones personales. 
 - Comenzamos a realizar las actividades correspondientes al Sprint 3.
 
+### Semana 2: 
+- Realizamos la resolución de la evidencia 4 en tiempo y forma. 
+
