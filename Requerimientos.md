@@ -7,17 +7,25 @@ El documento fue redactado en base al documento IEEE 830 y adaptados al enfoque 
 
 
 ## 📌 Estructura del documento:
-1️⃣ Introducción:
-Describe el objetivo del documento, público al que está dirigido y definiciones clave.
+1. ###  Introducción:
+ Describe el objetivo del documento, público al que está dirigido y definiciones clave.
 
-2️⃣ Descripción general del sistema:
-Presenta una visión del producto: su propósito, contexto, características generales.
+2. ###  Descripción general del sistema:
+ Presenta una visión del producto: su propósito, contexto, características generales.
 
-5️⃣ Restricciones:
-Límites impuestos por tecnología, tiempo, herramientas o políticas institucionales.
+3. ###  Restricciones:
+ Límites impuestos por tecnología, tiempo, herramientas o políticas institucionales.
 
-3️⃣ Requerimientos funcionales:
-Lista de funciones específicas que el sistema debe realizar, los requerimientos de color gris no serán implementados en esta versión.
+4. ### Requerimientos funcionales:
+ Lista de funciones específicas que el sistema debe realizar, los requerimientos de color gris no serán implementados en esta versión.
 
+5. ###  Diagramas de Casos de Uso
+Lista de Casos de Uso necesarios para ilustrar las interacciones clave entre los usuarios del sistema y las funcionalidades de la plataforma.
 
-**Link de requerimientos:**  🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1W5lJDLA7XYHNT62Umq6NRw_QPu7rPvCD/edit)
+ 6. ### Requerimientos NO funcionales:
+ Define las características de calidad y las limitaciones del sistema, como la usabilidad, seguridad, rendimiento, fiabilidad, y otras.
+
+ 7. ### Interfaces externas:
+ Detalla cómo el sistema interactúa con el entorno exterior, describiendo las interfaces de hardware, software y comunicación. 
+
+## Link de requerimientos: 🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1W5lJDLA7XYHNT62Umq6NRw_QPu7rPvCD/edit)
