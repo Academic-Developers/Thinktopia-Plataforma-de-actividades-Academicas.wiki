@@ -47,7 +47,6 @@ Cada integrante trabaja en una rama con su nombre de usuario o identificador. Es
 9. Cuando el proyecto esté listo para una entrega, el Scrum Master o la persona asignada crea la rama release.
 10. Se realizan las pruebas correspondientes en release y una vez que la versión sea estable se hace un merge hacía main y también se hace un merge de vuelta a develop para asegurar que las correcciones de la fase de lanzamiento no se pierdan.
 
-.
 ---
 
 ## ✅ Recomendaciones
