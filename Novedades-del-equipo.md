@@ -52,3 +52,5 @@
 ### Semana 3: 
 - Realizamos la resolución de la evidencia 4 en tiempo y forma. 
 
+### Semana 4: 
+- Realizamos la Retrospective en forma asincrónica por primera vez en clase. 
