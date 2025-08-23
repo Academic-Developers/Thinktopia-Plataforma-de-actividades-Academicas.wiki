@@ -45,8 +45,10 @@
 
 ### Semana 1: 
 - Evelin Checa ya no sigue en el equipo por razones personales. 
-- Comenzamos la división de tareas y a realizar las actividades correspondientes al Sprint 3.
 
 ### Semana 2: 
+- Comenzamos la división de tareas y a realizar las actividades correspondientes al Sprint 3.
+
+### Semana 3: 
 - Realizamos la resolución de la evidencia 4 en tiempo y forma. 
 
