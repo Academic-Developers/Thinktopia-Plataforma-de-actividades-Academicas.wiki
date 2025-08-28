@@ -54,7 +54,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **📅 Fecha:** --/08  
 **👥 Participantes:** Fran, Magui, Cesia.
 
-** 🔗 Link a la retrospectiva 3:
+**🔗 Link a la retrospectiva 3:**(https://docs.google.com/document/d/12is9R3NKIpBx1xXvnH3bZbyBUxpnd8UVDJz_j8VrMlk/edit?tab=t.0#heading=h.n41vxporc5v3)
 
 
 ## 4 - Sprint Review:
