@@ -19,6 +19,9 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 **Link de Planning 3:**(https://docs.google.com/document/d/1Bn1Qq2D7sdZmcq8PA5WLPegzPd93HQ3r0hlcsOylUwU/edit?tab=t.0)
 
+**Link de Planning 4:**(https://docs.google.com/document/d/1tUnMP5VqTCJCeSmKY89hWmE4Ule9rBKxH5iOVjbX7xk/edit?tab=t.0)
+
+
 ## 2 - Scrum Daily: 
  
 - Dia 1: 29/04/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
@@ -38,7 +41,6 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Día 13: 30/08/25 estuvieron presentes Magui, Cesia y Fran, no hubo imprevistos..
  
 ## 3 - Sprint Retrospective: 
-
 ### SPRINT 1:
 **📅 Fecha:** 23/04  
 **👥 Participantes:** Fran, Eve, Magui, Cesia.
@@ -59,7 +61,6 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 
 ## 4 - Sprint Review:
-
 ### SPRINT 3:
 **📅 Fecha:** 25/08/25  
 **👥 Participantes:** Fran, Magui, Cesia.
