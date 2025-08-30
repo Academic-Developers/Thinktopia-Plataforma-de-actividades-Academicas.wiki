@@ -54,3 +54,7 @@
 
 ### Semana 4: 
 - Realizamos la Retrospective en forma asincrónica por primera vez en clase. 
+
+### Semana 5: 
+-  Se realizo la PLANNING junto con la asignación de tareas de cada integrante. 
+-  Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia 5.
