@@ -64,7 +64,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **📅 Fecha:** 05/09 
 **👥 Participantes:** Fran, Magui, Cesia.
 
-**🔗 Link a la retrospectiva 4:**()
+**🔗 Link a la retrospectiva 4:**(https://app.mural.co/t/thinktopia6845/m/thinktopia6845/1757110622261/71f1594be9fcc2b648e13a4722587f6f39708ea8)
 
 ## 4 - Sprint Review:
 ### SPRINT 3:
