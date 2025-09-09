@@ -38,7 +38,8 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Dia 10: 07/06/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
 - Dia 11: 09/08/25 estuvimos todos (Fran, Cesia, Magui) y no hubo imprevistos. 
 - Día 12: 19/08/25 estuvieron presentes Cesia y Fran, el imprevisto fue no coordinar el horario.
-- Día 13: 30/08/25 estuvieron presentes Magui, Cesia y Fran, no hubo imprevistos..
+- Día 13: 30/08/25 estuvieron presentes Magui, Cesia y Fran, no hubo imprevistos.
+- Día 13: 05/09/25 estuvieron presentes Magui, Cesia, no hubo imprevistos.
  
 ## 3 - Sprint Retrospective: 
 ### SPRINT 1:
@@ -54,11 +55,16 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **🔗 Link a la retrospectiva 2:**(https://app.mural.co/t/thinktopia0465/m/thinktopia0465/1749682806695/eea72b327eb0e7f263f86724f67f3baf44909216)
 
 ### SPRINT 3:
-**📅 Fecha:** --/08  
+**📅 Fecha:** 30/08  
 **👥 Participantes:** Fran, Magui, Cesia.
 
 **🔗 Link a la retrospectiva 3:**(https://docs.google.com/document/d/12is9R3NKIpBx1xXvnH3bZbyBUxpnd8UVDJz_j8VrMlk/edit?tab=t.0#heading=h.n41vxporc5v3)
 
+### SPRINT 4:
+**📅 Fecha:** 05/09 
+**👥 Participantes:** Fran, Magui, Cesia.
+
+**🔗 Link a la retrospectiva 4:**()
 
 ## 4 - Sprint Review:
 ### SPRINT 3:
