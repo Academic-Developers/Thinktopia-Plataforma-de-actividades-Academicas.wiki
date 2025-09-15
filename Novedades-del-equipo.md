@@ -58,3 +58,8 @@
 ### Semana 5: 
 -  Se realizo la PLANNING junto con la asignación de tareas de cada integrante. 
 -  Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia 5.
+
+### Semana 6: 
+-  Realizamos la resolución de la evidencia 4 en tiempo y forma. 
+- Cáceres Giménez Cesia por cuestiones personales ya no formara parte del grupo.
+
