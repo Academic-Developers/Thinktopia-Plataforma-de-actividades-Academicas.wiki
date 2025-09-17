@@ -9,4 +9,5 @@ Representan la estructura lógica de la base de datos, mostrando las entidades, 
 ### 2 - Diagramas de Clases:
 Muestran la estructura estática del sistema, detallando las clases, sus atributos y los métodos que componen la lógica de la aplicación. Ilustran las relaciones de herencia, asociación y composición, fundamentales en el diseño POO de Thinktopia.
 
-🔗 Enlace del diagrama:[Ver Diagramas DER-ER](https://docs.google.com/document/d/1CjqE8vQiWOKEOx6TWGxNh6cffKSEW6XVBlkg9JJuTfQ/edit?tab=t.0)
+🔗 Enlace del diagrama DER-ER:[Ver Diagramas DER-ER](https://docs.google.com/document/d/1CjqE8vQiWOKEOx6TWGxNh6cffKSEW6XVBlkg9JJuTfQ/edit?tab=t.0)
+🔗 Enlace del Casos de Uso:[Ver Casos de Uso](https://lucid.app/lucidchart/8fcb9573-a30d-4adf-9983-67407633cd59/edit?invitationId=inv_1a0e2b7f-291c-4afd-96af-049167510fce&page=CgrRrhQ4-In8#
