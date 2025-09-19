@@ -21,6 +21,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 **Link de Planning 4:**(https://docs.google.com/document/d/1tUnMP5VqTCJCeSmKY89hWmE4Ule9rBKxH5iOVjbX7xk/edit?tab=t.0)
 
+**Link de Planning 5**(https://docs.google.com/document/d/1NOpPl0ckzczx0-ypk-zruKYYStN9BHwKx7KI2tuguB4/edit?tab=t.0)
 
 ## 2 - Scrum Daily: 
  
