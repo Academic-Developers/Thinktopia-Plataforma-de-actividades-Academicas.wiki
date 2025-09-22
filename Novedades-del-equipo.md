@@ -66,3 +66,5 @@
 ### Semana 7: 
 - Realizamos la planning junto con la asignación de tareas de cada integrante.
 
+### Semana 8: 
+- Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia 6.
