@@ -63,3 +63,6 @@
 -  Realizamos la resolución de la evidencia 4 en tiempo y forma. 
 - Cáceres Giménez Cesia por cuestiones personales ya no formara parte del grupo.
 
+### Semana 7: 
+- Realizamos la planning junto con la asignación de tareas de cada integrante.
+
