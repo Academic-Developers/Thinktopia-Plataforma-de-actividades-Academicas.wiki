@@ -7,8 +7,7 @@ Bienvenidos a la documentación del proyecto del equipo **Academic Developers**.
 
 | Nº | Nombre completo                          | Rol       | Usuario Git          |
 |----|------------------------------------------|---------- |----------------------|
-| 1  | Cáceres Giménez Cesia Fiorella           | Developer | Cesiaf               |
-| 2  | Toro Goitea Francisco Nicolas            | Developer | Francisco            |
-| 3 | Cabrera Milagros Magaly                   | Scrum     | MilagrosCabrera      |
+| 1  | Toro Goitea Francisco Nicolas            | Developer | Francisco            |
+| 2 | Cabrera Milagros Magaly                   | Scrum     | MilagrosCabrera      |
 
 
