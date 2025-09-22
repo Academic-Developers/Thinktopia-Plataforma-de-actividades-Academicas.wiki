@@ -41,6 +41,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Día 12: 19/08/25 estuvieron presentes Cesia y Fran, el imprevisto fue no coordinar el horario.
 - Día 13: 30/08/25 estuvieron presentes Magui, Cesia y Fran, no hubo imprevistos.
 - Día 13: 05/09/25 estuvieron presentes Magui, Cesia, no hubo imprevistos.
+- Día 14: 22/09/25 estuvieron presentes Magui, Fran, no hubo imprevistos.
  
 ## 3 - Sprint Retrospective: 
 ### SPRINT 1:
