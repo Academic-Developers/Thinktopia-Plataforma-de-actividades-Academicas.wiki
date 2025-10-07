@@ -24,7 +24,7 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 **Link de Planning 5**(https://docs.google.com/document/d/1NOpPl0ckzczx0-ypk-zruKYYStN9BHwKx7KI2tuguB4/edit?tab=t.0)
 
 ## 2 - Scrum Daily: 
- 
+ ### Primer Sprint
 - Dia 1: 29/04/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
 - Dia 2: 1/05/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y no hubo imprevistos.
 - Dia 3: 2/05/25 estuvo presente: Caro, Cesia, Milagros, Eve, Fran y el imprevisto que tuvimos fue coordinar el horario.
@@ -32,17 +32,26 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Dia 5: 7/05/25 estuvo presente: Caro, Cesia, Milagros, Eve y hubo imprevistos en cuanto a organización de horario por parte de todos.
 - Dia 6: 10/5/25 estuvimos presentes todos menos Caro a través de mensajes, el imprevisto fue no coordinar los horarios. 
 - Dia 7: 14/5/25 estuvimos presentes todos menos Caro a través de mensajes, el imprevisto fue nuevamente no coordinar la hora prevista para la reunión.
+
+ ### Segundo Sprint
 - Dia 8: 17/5/25 estuvimos presentes todos menos Caro a través de mensajes, el imprevisto fue nuevamente no coordinar para la reunión.
 - Dia 9: 18/5/25 estuvimos presentes todos menos Magui y no hubo imprevistos en la reunión. 
 - Dia 10: 24/5/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
 - Dia 10: 30/5/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
-- Dia 10: 07/06/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
+
+ ### Tercer Sprint
+ - Dia 10: 07/06/25 estuvimos presentes todos y no hubo imprevistos en la reunión. 
 - Dia 11: 09/08/25 estuvimos todos (Fran, Cesia, Magui) y no hubo imprevistos. 
 - Día 12: 19/08/25 estuvieron presentes Cesia y Fran, el imprevisto fue no coordinar el horario.
+
+### Cuarto Sprint
 - Día 13: 30/08/25 estuvieron presentes Magui, Cesia y Fran, no hubo imprevistos.
 - Día 13: 05/09/25 estuvieron presentes Magui, Cesia, no hubo imprevistos.
+
+ ### Quinto Sprint
 - Día 14: 22/09/25 estuvieron presentes Magui, Fran, no hubo imprevistos.
 - Dia 15: 29/09/25 estuvimos presentes Fran y Magui, no hubo imprevistos.
+- Dia 16: 7/10/25 estuvimos presentes Fran y Magui, no hubo imprevistos.
  
 ## 3 - Sprint Retrospective: 
 ### SPRINT 1:
