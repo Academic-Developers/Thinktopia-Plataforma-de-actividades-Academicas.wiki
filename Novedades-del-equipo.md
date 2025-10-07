@@ -60,7 +60,7 @@
 -  Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia 5.
 
 ### Semana 6: 
--  Realizamos la resolución de la evidencia 4 en tiempo y forma. 
+-  Realizamos la resolución de la evidencia 5 en tiempo y forma. 
 - Cáceres Giménez Cesia por cuestiones personales ya no formara parte del grupo.
 
 ### Semana 7: 
@@ -68,3 +68,6 @@
 
 ### Semana 8: 
 - Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia 6.
+
+### Semana 9: 
+- Entregamos en tiempo y forma la evidencia 6.
