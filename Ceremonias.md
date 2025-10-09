@@ -52,7 +52,8 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 - Día 14: 22/09/25 estuvieron presentes Magui, Fran, no hubo imprevistos.
 - Dia 15: 29/09/25 estuvimos presentes Fran y Magui, no hubo imprevistos.
 - Dia 16: 7/10/25 estuvimos presentes Fran y Magui, no hubo imprevistos.
- 
+- Dia 17: 11/10/25  estuvimos presentes Fran y Magui, no hubo imprevistos.
+
 ## 3 - Sprint Retrospective: 
 ### SPRINT 1:
 **📅 Fecha:** 23/04  
