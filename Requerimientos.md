@@ -25,7 +25,4 @@ Lista de Casos de Uso necesarios para ilustrar las interacciones clave entre los
  6. ### Requerimientos NO funcionales:
  Define las características de calidad y las limitaciones del sistema, como la usabilidad, seguridad, rendimiento, fiabilidad, y otras.
 
- 7. ### Interfaces externas:
- Detalla cómo el sistema interactúa con el entorno exterior, describiendo las interfaces de hardware, software y comunicación. 
-
-## Link de requerimientos: 🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1KgtPgmdmFIozS5BBl4CmNhyyk4EAodQ2/edit?rtpof=true&tab=t.0)
+## Link de requerimientos: 🔗 [Ver Documento completo IEEE 830 – Thinktopia](https://docs.google.com/document/d/1KgtPgmdmFIozS5BBl4CmNhyyk4EAodQ2/edit)
