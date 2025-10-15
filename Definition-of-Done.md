@@ -26,7 +26,7 @@ Cada tarea (TK), (US) o ítem se considerará “Hecho” solo si cumple con los
 ### Tareas Técnicas / Desarrollo (código, maquetado, implementación)
 
 - La tarea está completamente implementada y cumple con la funcionalidad esperada.
-- El código es limpio, legible y sigue las convenciones acordadas (HTML semántico, buenas prácticas en CSS, estructura en Angular/Django si aplica).
+- El código es limpio, legible y sigue las convenciones acordadas (HTML semántico, buenas prácticas en CSS, Angular y Django).
 - El código está documentado internamente cuando es necesario (nombres claros, comentarios útiles).
 - La vista o componente es responsive y funciona correctamente en distintos tamaños de pantalla.
 - La aplicación es accesible y cumple con las pautas WCAG 2.1 AA.
@@ -43,12 +43,11 @@ Cada tarea (TK), (US) o ítem se considerará “Hecho” solo si cumple con los
 - Se usó vocabulario técnico apropiado y sin errores gramaticales ni ortográficos.
 - Está alojado en la ubicación correspondiente (Wiki, README).
 - Refleja el estado actual del proyecto a la fecha de entrega.
-- Fue revisado por otro miembro del equipo (QA o revisión cruzada).
-- Se referencia correctamente desde el Readme o la Wiki si es relevante.
+- Fue revisado por otro miembro del equipo.
 
 ## Consideraciones y exclusiones
 
-- Este DoD no incluye pruebas unitarias ni de integración, ya que no están contempladas en esta etapa del proyecto.
+- Este DoD no incluye pruebas unitarias ni de integración.
 - Algunas tareas pueden depender de datos simulados o estructuras temporales.
 - Si una tarea depende de otra, no se debe cerrar hasta que todas las dependencias estén resueltas.
  
@@ -57,4 +56,4 @@ Cada tarea (TK), (US) o ítem se considerará “Hecho” solo si cumple con los
 
   
 
-**Última revisión:** 2025-10-09
+**Última revisión:** 2025-15-10
