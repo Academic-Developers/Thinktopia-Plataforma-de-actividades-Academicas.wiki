@@ -1,6 +1,4 @@
-
-
-# #    Novedades del equipo:
+# #    Novedades del equipo
 ## Primer Cuatrimestre 
 ### Semana 1: 
 - Se conformo el quipo de trabajo. 
