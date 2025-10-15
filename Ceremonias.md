@@ -1,5 +1,4 @@
-# Ceremonias de Scrum – Academic Developers
-
+# Ceremonias de Scrum 
  Bienvenidos a la sección de **Ceremonias Scrum** que realizamos en equipo para el proyecto **Thinktopia – Plataforma de Actividades Académicas**, aquí vas a encontrar información clara y organizada sobre las principales ceremonias que guían nuestro proceso de desarrollo ágil, su propósito, frecuencia y cómo las aplicamos dentro del proyecto Thinktopia.
 
 
@@ -57,32 +56,32 @@ En esta ceremonia dejamos definidos los siguientes puntos clave del Sprint actua
 
 ## 3 - Sprint Retrospective: 
 ### SPRINT 1:
-**📅 Fecha:** 23/04  
-**👥 Participantes:** Fran, Eve, Magui, Cesia.
+**Fecha:** 23/04  
+**Participantes:** Fran, Eve, Magui, Cesia.
 
 **🔗 Link a la retrospectiva 1:**(https://docs.google.com/document/d/1K8CHbWupi5AHggaDY_Q-XEC6YXx6bAExNq-xp0o1Ndc/edit?tab=t.0#heading=h.n41vxporc5v3)
 
 ### SPRINT 2:
-**📅 Fecha:** 21/07  
-**👥 Participantes:** Fran, Eve, Magui, Cesia.
+**Fecha:** 21/07  
+**Participantes:** Fran, Eve, Magui, Cesia.
 
 **🔗 Link a la retrospectiva 2:**(https://app.mural.co/t/thinktopia0465/m/thinktopia0465/1749682806695/eea72b327eb0e7f263f86724f67f3baf44909216)
 
 ### SPRINT 3:
-**📅 Fecha:** 30/08  
-**👥 Participantes:** Fran, Magui, Cesia.
+**Fecha:** 30/08  
+**Participantes:** Fran, Magui, Cesia.
 
 **🔗 Link a la retrospectiva 3:**(https://docs.google.com/document/d/12is9R3NKIpBx1xXvnH3bZbyBUxpnd8UVDJz_j8VrMlk/edit?tab=t.0#heading=h.n41vxporc5v3)
 
 ### SPRINT 4:
-**📅 Fecha:** 05/09 
-**👥 Participantes:** Fran, Magui, Cesia.
+**Fecha:** 05/09 
+**Participantes:** Fran, Magui, Cesia.
 
 **🔗 Link a la retrospectiva 4:**(https://docs.google.com/document/d/16MzV67gxKTKprnzw79rlJQJpzwJwoFTXSmA4mwLxp8s/edit?tab=t.0)
 
 ## 4 - Sprint Review:
 ### SPRINT 3:
-**📅 Fecha:** 25/08/25  
-**👥 Participantes:** Fran, Magui, Cesia.
+**Fecha:** 25/08/25.
+**Participantes:** Fran, Magui, Cesia.
 
 **🔗 Link a la presentacion:**(https://docs.google.com/presentation/d/1CctMcFDC3XIPKK5vOT9Qu0yiGAql4Wum4v_Nx2knvFk/edit?slide=id.g364b71a4830_1_149#slide=id.g364b71a4830_1_149)
