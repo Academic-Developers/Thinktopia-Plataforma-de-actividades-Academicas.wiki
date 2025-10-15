@@ -1,12 +1,12 @@
 # Sistema de Branching en Academic Developers 
 
-## 🧠 Objetivo
+##  Objetivo
 
 Establecer una estructura clara para el uso de ramas en el repositorio del proyecto, facilitando la colaboración del equipo, la integración de nuevas funcionalidades y el control de versiones.
 
 ---
 
-## 🌳 Ramas Principales
+##  Ramas Principales
 
 ### `main`
 - Representa la versión estable del proyecto.
@@ -24,7 +24,7 @@ Establecer una estructura clara para el uso de ramas en el repositorio del proye
 - La persona designada fusiona la rama relase hacia develop y main. 
 ---
 
-## 👥 Ramas Personales
+##  Ramas Personales
 
 Cada integrante trabaja en una rama con su nombre de usuario o identificador. Esto permite:
 
@@ -34,7 +34,7 @@ Cada integrante trabaja en una rama con su nombre de usuario o identificador. Es
 
 ---
 
-## 🔁 Flujo de Trabajo
+##  Flujo de Trabajo
 
 1. Clonar el repositorio.
 2. Crear o actualizar la rama personal si no existe.
@@ -49,7 +49,7 @@ Cada integrante trabaja en una rama con su nombre de usuario o identificador. Es
 
 ---
 
-## ✅ Recomendaciones
+##  Recomendaciones
 
 - Hacer `pull` frecuente de la rama `develop` para evitar conflictos.
 - Nombrar bien los *commits* (ejemplo: `feat: agregar vista de estadísticas`).
