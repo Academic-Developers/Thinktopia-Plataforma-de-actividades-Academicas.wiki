@@ -1,6 +1,6 @@
-#  📄 Requerimientos del Sistema - **Academic Developers**
+#   Requerimientos del Sistema 
 
-En esta sección se detallan los requerimientos funcionales para la **Thinktopia - Plataforma de Actividades Academicas**  y, en futuras versiones, también se incluirán los requerimientos no funcionales. 
+En esta sección se detallan los requerimientos funcionales para la **Thinktopia - Plataforma de Actividades Academicas**  y los requerimientos no funcionales. 
 
 Se define el alcance del proyecto, las funcionalidades clave, las restricciones identificadas y los objetivos propuestos. 
 El documento fue redactado en base al documento IEEE 830 y adaptados al enfoque ágil del proyecto Thinktopia.
