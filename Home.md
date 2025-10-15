@@ -3,7 +3,7 @@
 Bienvenidos a la documentación del proyecto del equipo **Academic Developers**. Aquí vas a encontrar toda la información relevante sobre como se conforma nuestro team, organizada en distintas secciones:
 
 
-# #  🧑‍💻 Integrantes del equipo:
+# #  Integrantes del equipo:
 
 | Nº | Nombre completo                          | Rol       | Usuario Git          |
 |----|------------------------------------------|---------- |----------------------|
