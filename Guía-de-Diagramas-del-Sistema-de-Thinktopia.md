@@ -1,4 +1,4 @@
-# # Guía de Diagramas del Sistema de Thinktopia
+# # Guía de Diagramas
 En esta sección se documentan los diagramas utilizados para visualizar la arquitectura y el diseño del sistema Thinktopia - Plataforma de Actividades Académicas. Estos diagramas son una herramienta clave para entender las relaciones entre los datos y la estructura del código, siguiendo los principios de la Programación Orientada a Objetos (POO).
 
 ## Tipos de Diagramas UML
