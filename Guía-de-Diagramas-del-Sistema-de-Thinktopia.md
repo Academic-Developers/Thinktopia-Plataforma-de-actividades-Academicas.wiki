@@ -17,3 +17,7 @@ Muestran la estructura estática del sistema, detallando las clases, sus atribut
 Describen las interacciones entre los usuarios (actores) y el sistema, representando las funcionalidades clave de la plataforma desde la perspectiva del usuario. Son útiles para entender el comportamiento del sistema sin entrar en detalles de implementación.
 
 🔗 Enlace del Casos de Uso:[Ver Casos de Uso de Modulos](https://lucid.app/lucidchart/c829b238-97d9-40c4-bbaf-7a28abcd3024/edit?from_internal=true)
+
+🔗 Enlace del Casos de EV6:[Ver Casos de Uso de Ev6](https://drive.google.com/file/d/1bCI0YYkbn98gI2UOxh8bbK6OlkqZ4ztP/view?usp=sharing)
+
+
