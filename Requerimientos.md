@@ -6,7 +6,7 @@ Se define el alcance del proyecto, las funcionalidades clave, las restricciones 
 El documento fue redactado en base al documento IEEE 830 y adaptados al enfoque ágil del proyecto Thinktopia.
 
 
-## 📌 Estructura del documento:
+##  Estructura del documento:
 1. ###  Introducción:
  Describe el objetivo del documento, público al que está dirigido y definiciones clave.
 
