@@ -1,6 +1,6 @@
 
 
-# #   📅 Novedades del equipo:
+# #    Novedades del equipo:
 ## Primer Cuatrimestre 
 ### Semana 1: 
 - Se conformo el quipo de trabajo. 
@@ -69,5 +69,9 @@
 ### Semana 8 y 9: 
 - Comenzamos a realizar las actividades correspondientes para poder entregar en tiempo y forma la evidencia 6.
 
-### Semana 10: 
+### Semana 10:
+- Se actualizo toda la documentación del proyecto(Abp, Plantilla de requerimientos,diagramas)
+
+### Semana 11: 
 - Entregamos en tiempo y forma la evidencia 6.
+- Finalizamos las correcciones de los diagramas UML.
