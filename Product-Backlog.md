@@ -1,10 +1,10 @@
-#  Product Backlog - **Academic Developers**
+#  Product Backlog 
 
 Este documento presenta el Product Backlog del proyecto **Thinktopia – Plataforma de Actividades Académicas** , fue organizado en diferentes historias de usuario priorizadas considerando las funcionalidades clave esperadas del sistema, la complejidad técnica y los roles involucrados.
 
 El backlog fue desarrollado en base a los principios del enfoque ágil, alineado al marco de trabajo Scrum, y en correspondencia con los requerimientos funcionales establecidos previamente según el estándar IEEE 830, adaptados para una implementación iterativa e incremental.
 
-## 🧭 Estructura del documento: 
+##  Estructura del documento: 
 Este documento se organiza en las siguientes secciones:
 
 - **Product Backlog**: Tabla completa de historias de usuario priorizadas, con su estado, rol, criterios de aceptación y dependencias.
