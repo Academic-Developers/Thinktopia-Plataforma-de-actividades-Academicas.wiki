@@ -1,5 +1,5 @@
 
-# ✅ Definition of Done (DoD) - Thinktopia Project
+#  Definition of Done (DoD) - Thinktopia Project
 
 **Objetivo:** Asegurar que cada tarea esté completamente terminada y cumpla con los estándares mínimos de calidad acordados por el equipo de Thinktopia.
 
