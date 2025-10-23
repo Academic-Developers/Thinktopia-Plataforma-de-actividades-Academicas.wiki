@@ -25,17 +25,23 @@ Cada tarea (TK), (US) o ítem se considerará “Hecho” solo si cumple con los
 
 ### Tareas Técnicas / Desarrollo (código, maquetado, implementación)
 
-- La tarea está completamente implementada y cumple con la funcionalidad esperada.
-- El código es limpio, legible y sigue las convenciones acordadas (HTML semántico, buenas prácticas en CSS, Angular y Django).
-- El código está documentado internamente cuando es necesario (nombres claros, comentarios útiles).
+- El código es limpio, legible y sigue las convenciones acordadas:
+    - HTML semántico, buenas prácticas en CSS.
+    - **Angular:** Se respeta la guía de estilo de Angular (estructura por módulos o *feature*). Los componentes son modulares y siguen el principio de responsabilidad única(SRP).
+    - **Django:** Se siguen las convenciones de Django(estructura de apps, modelos, vistas, templates). Se utiliza el patrón MVT (Model-View-Template).
+- El código está documentado internamente cuando es necesario:
+    - Nombres claros, comentarios útiles.
+    - **Angular:** Se usan comentarios JSDoc o similares para documentar componentes, servicios y métodos clave.
+    - **Django:** Los modelos y vistas críticos tienen docstrings claros explicando su propósito y lógica.
 - La vista o componente es responsive y funciona correctamente en distintos tamaños de pantalla.
 - La aplicación es accesible y cumple con las pautas WCAG 2.1 AA.
-- El HTML y CSS pasan la validación W3C. Se ejecutaron pruebas manuales y funcionales.
+- El HTML y CSS pasan la validación W3C. **Se ejecutaron pruebas manuales y funcionales, incluyendo:**
+    - **Angular:** Verificación de la **correcta interacción y flujo de datos** entre componentes y servicios.
+    - **Django:** Validación de los *endpoints* de la API y las consultas a la base de datos (ORMs) para asegurar su **eficiencia y seguridad**.
 - Se ejecutó Lighthouse y no se obtuvieron valores críticos (<60%) sin justificar.
 - El código está correctamente versionado en Git y tiene mensajes de commit claros, atómicos y con prefijos.
 - Fue revisado por al menos un integrante del equipo (Pull Request o revisión cruzada).
 - El código es mergeable sin conflictos y sigue la estructura de carpetas definida.
-
 
 ### Tareas de Documentación (Wiki, DoD, ceremonias, manuales, readme)
 
@@ -56,4 +62,4 @@ Cada tarea (TK), (US) o ítem se considerará “Hecho” solo si cumple con los
 
   
 
-**Última revisión:** 2025-15-10
+**Última revisión:** 2025-23-10
